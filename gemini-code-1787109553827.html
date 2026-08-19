@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmbraceOurDifferences | Unity in Diversity</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #2b2b2b;
+      background-color: #fcfcfc;
+    }
+
+    /* Vibrant Multi-Color Header */
+    header {
+      background: linear-gradient(135deg, #ff4e50, #f9d423, #00c9ff, #92fe9d, #e100ff);
+      background-size: 300% 300%;
+      animation: rainbowGlow 12s ease infinite;
+      color: white;
+      text-align: center;
+      padding: 50px 20px 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    /* Logo Styling */
+    .logo-container {
+      margin-bottom: 15px;
+    }
+
+    .logo-container img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%; /* Keeps it in a neat circular frame */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      border: 3px solid #ffffff;
+    }
+
+    @keyframes rainbowGlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      font-weight: 300;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    /* Navigation Bar */
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #ff4e50;
+      color: #fff;
+    }
+
+    /* Main Content Containers */
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    /* Multi-color accent line under headings */
+    h2::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(to right, #ff4e50, #00c9ff, #92fe9d);
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    /* About Section */
+    .about-card {
+      background: white;
+      border-left: 6px solid #00c9ff;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      font-size: 1.1rem;
+    }
+
+    /* Events Section (Empty State Box) */
+    .no-events-card {
+      background: white;
+      border-radius: 12px;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      border-top: 5px solid #92fe9d;
+    }
+
+    .no-events-card p {
+      font-size: 1.1rem;
+      color: #666;
+    }
+
+    /* Form Section */
+    .form-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      border-top: 5px solid #e100ff;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: linear-gradient(to right, #ff4e50, #e100ff);
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1.05rem;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Banner -->
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpeg" alt="EmbraceOurDifferences Logo">
+    </div>
+    <h1>EmbraceOurDifferences</h1>
+    <p>Celebrating diversity, culture, and community across our campus.</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#events">Events</a>
+    <a href="#connect">Get Connected</a>
+  </nav>
+
+  <!-- About Us Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about-card">
+      <p>Welcome to our vibrant home! <strong>EmbraceOurDifferences</strong> is dedicated to honoring the diverse tapestry of backgrounds, traditions, and perspectives that make up our community. We provide an inclusive space for students to share their heritage, learn about different global cultures, and build lasting friendships.</p>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="no-events-card">
+      <p>🎉 Stay tuned! We are currently planning our upcoming events. Join our club via the form below to get notified when new events are announced.</p>
+    </div>
+  </section>
+
+  <!-- Get Connected Section -->
+  <section id="connect">
+    <h2>Get Connected</h2>
+    <div class="form-card">
+      <form id="joinForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="interests">What cultures or activities are you excited to learn about?</label>
+          <textarea id="interests" rows="4" placeholder="Tell us a little bit about yourself!"></textarea>
+        </div>
+        <button type="submit">Join the Club</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 EmbraceOurDifferences. Everyone is welcome!</p>
+  </footer>
+
+  <script>
+    document.getElementById('joinForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for connecting with EmbraceOurDifferences! We will reach out to you soon.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
